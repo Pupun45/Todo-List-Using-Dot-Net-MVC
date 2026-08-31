@@ -1,0 +1,65 @@
+## .NET / ASP.NET Core
+
+# Build outputs
+bin/
+obj/
+
+# NuGet packages
+*.nupkg
+*.snupkg
+.nuget/
+packages/
+project.lock.json
+project.fragment.lock.json
+artifacts/
+
+# Visual Studio & Rider
+.vs/
+.idea/
+*.user
+*.suo
+*.userosscache
+*.sln.docstates
+*.rsuser
+
+# MSBuild
+*.pidb
+*.polytest
+
+# Logs
+*.log
+logs/
+
+# Published output
+publish/
+out/
+
+# Entity Framework migrations auto-generated files (keep the Migrations folder, ignore snapshots if desired)
+# Uncomment the line below if you want to ignore migrations entirely:
+# Migrations/
+
+# App secrets & sensitive config
+appsettings.Development.json
+appsettings.Local.json
+appsettings.Production.json
+secrets.json
+*.pfx
+*.p12
+
+# Environment variables
+.env
+.env.*
+
+# OS files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# dotnet tools
+.config/dotnet-tools.json
+
+# Test results
+TestResults/
+coverage/
+*.trx
+*.coveragexml
